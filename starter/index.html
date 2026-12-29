@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Turner — your next chapter starts here</title>
+  <meta name="description" content="Discover your next read with Page Turner, powered by the free Open Library catalogue.">
+  <meta name="theme-color" content="#f7f4ed">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preconnect" href="https://covers.openlibrary.org">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="top">
+      <a class="brand" href="./" aria-label="Page Turner home"><span class="brand-mark" aria-hidden="true">✦</span><span>page<span class="brand-accent">turner</span></span></a>
+      <div class="top-note"><span class="live-dot"></span> A little corner for curious minds</div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">THE WORLD IS IN YOUR BOOKSHELF</p>
+          <h1 id="hero-title">Find your next<br><em>favourite</em> read.</h1>
+          <p class="hero-description">From timeless classics to hidden gems, discover a book worth getting lost in.</p>
+          <div class="hero-proof"><span>✧</span> Millions of titles <i></i> Free to explore <i></i> No sign-up needed</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun-disc"></div>
+          <div class="floating-star star-one">✳</div><div class="floating-star star-two">✦</div>
+          <div class="book-stack stack-back"><span></span></div>
+          <div class="book-stack stack-mid"><span></span></div>
+          <div class="book-stack stack-front"><span></span><b>THE<br>STORY<br>GOES ON</b></div>
+          <div class="art-caption">OPEN A BOOK.<br>OPEN A WORLD.</div>
+        </div>
+      </section>
+
+      <section class="finder-panel" aria-label="Find a book">
+        <div class="panel-heading"><div><p class="eyebrow">YOUR PERSONAL BOOK HUNT</p><h2>What are we reading today?</h2></div><span class="panel-icon" aria-hidden="true">⌕</span></div>
+        <form id="search" class="search" role="search">
+          <label for="query">Search by title, author or subject</label>
+          <div class="search-row">
+            <span class="input-icon" aria-hidden="true">⌕</span>
+            <input id="query" type="search" name="q" required autocomplete="off" placeholder="Try The Hobbit, Jane Austen, science…">
+            <button type="submit"><span>Find books</span><span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+        <div id="controls" class="controls">
+          <div class="control"><label for="sort">Sort your results</label><select id="sort">
+            <option value="relevance">Best match</option><option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option><option value="title">Title, A to Z</option>
+          </select></div>
+          <div class="control"><label for="from">Published from</label><input type="number" id="from" min="1400" max="2100" inputmode="numeric" placeholder="e.g. 1950"></div>
+          <div class="control"><label for="to">Published until</label><input type="number" id="to" min="1400" max="2100" inputmode="numeric" placeholder="e.g. 2024"></div>
+          <p class="filter-hint">Fine-tune the shelves to your taste.</p>
+        </div>
+      </section>
+
+      <section class="discover-section" aria-label="Search results">
+        <div class="results-heading"><div><p class="eyebrow">THE READING LIST</p><h2>Bookshelf <span>discoveries</span></h2></div><span class="results-stamp">CURATED BY CURIOSITY</span></div>
+        <p id="status" class="status" role="status">Your next favourite might be one search away. Enter a title, author or subject above to begin.</p>
+        <button id="retry" class="retry" type="button" hidden>Try again <span aria-hidden="true">↗</span></button>
+        <ul id="results" class="results" aria-label="Books found"></ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <a class="footer-brand" href="./">✦ pageturner</a>
+      <p>Made for readers, powered by <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer">Open Library</a>.</p>
+      <p class="footer-small">A universe of stories, one search at a time.</p>
+      <p class="demo-note">Want to take it for a spin? Add <code>?demo</code> to the address to try sample books without internet.</p>
+    </footer>
+  </div>
+  <p id="todo-note" class="todo-note" hidden></p>
+</body>
+</html>
